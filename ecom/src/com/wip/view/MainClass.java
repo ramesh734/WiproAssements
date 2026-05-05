@@ -13,7 +13,7 @@ import com.wip.exception.UserNotFoundException;
 
 public class MainClass {
 	public void run1() {
-		System.out.println("Welcome to Ecom - App !!");
+		System.out.println("Welcome to Ecommerce - App !!");
 		ProductInterface pc = new ProductController();
 		Scanner sc = new Scanner(System.in);
 		String continueChoice=null;
